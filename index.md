@@ -404,4 +404,16 @@ function openTab(evt, tabName) {
   document.getElementById(tabName).classList.add("active");
   evt.currentTarget.classList.add("active");
 }
+
+window.addEventListener('load', function () {
+  setTimeout(function () {
+    document.querySelectorAll('.gc-card-views').forEach(function (el) {
+      fetch('https://drkembhavi.goatcounter.com/counter/' +
+            encodeURIComponent(el.dataset.path) + '.json')
+        .then(function (r) { return r.ok ? r.json() : { count: '0' }; })
+        .then(function (d) { el.textContent = '👁 ' + d.count; })
+        .catch(function () { el.textContent = '👁 0'; });
+    });
+  }, 1500);
+});
 </script>
