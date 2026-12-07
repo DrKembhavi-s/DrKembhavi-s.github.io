@@ -367,7 +367,9 @@ nav a:hover { background: #2c5530; color: white; }
         <span class="category-tag {{ post.categories[0] | downcase | replace: ' ', '-' | remove: '&' | replace: '--', '-' }}">
           {{ post.categories[0] }}
         </span>
-        <span style="margin-left: 1rem; color: #718096;">{{ post.date | date: "%B %d, %Y" }}</span>
+                <span style="margin-left: 1rem; color: #718096;">{{ post.date | date: "%B %d, %Y" }}</span>
+        <span class="gc-card-views" data-path="{{ post.url | relative_url }}"
+              style="margin-left: 1rem; color: #718096;">👁 …</span>
       </div>
       <!-- ✅ KEY FIX: div instead of h3 — stops minima adding anchor link icon -->
       <div class="article-title">
