@@ -212,6 +212,9 @@ nav a:hover { background: #2c5530; color: white; }
 }
 </style>
 
+<script data-goatcounter="https://drkembhavi.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+        
 <!-- Simple Navigation -->
 <nav>
   <a href="/">Home</a>
