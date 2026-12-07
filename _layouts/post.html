@@ -9,10 +9,26 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}">
         {{ page.date | date: "%B %d, %Y" }}
       </time>
-      {% if page.categories %}
+            {% if page.categories %}
         • <span class="post-category">{{ page.categories | first | capitalize }}</span>
       {% endif %}
     </p>
+
+    <!-- GoatCounter: views for this article -->
+    <p class="post-views" style="color:#666; font-size:0.95rem; margin-top:0.25rem;">
+      👁 <span id="gc-views">…</span> views
+    </p>
+    <script>
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          fetch('https://drkembhavi.goatcounter.com/counter/' +
+                encodeURIComponent(location.pathname) + '.json')
+            .then(function (r) { return r.ok ? r.json() : { count: '0' }; })
+            .then(function (d) { document.getElementById('gc-views').textContent = d.count; })
+            .catch(function () { document.getElementById('gc-views').textContent = '0'; });
+        }, 1500);
+      });
+    </script>
   </header>
 
   <div class="post-content">
