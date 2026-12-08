@@ -397,7 +397,6 @@ nav a:hover { background: #2c5530; color: white; }
 
 <script>
 function openTab(evt, tabName) {
-function openTab(evt, tabName) {
   var i, tabcontent, tablinks;
   tabcontent = document.getElementsByClassName("tab-content");
   for (i = 0; i < tabcontent.length; i++) {
