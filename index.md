@@ -66,7 +66,7 @@
   display: none;
   background: white;
   padding: 2rem;
-  border-radius: 10px;
+    border-radius: 10px;
   box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
 .tab-content.active { display: block; }
@@ -367,7 +367,7 @@ nav a:hover { background: #2c5530; color: white; }
         <span class="category-tag {{ post.categories[0] | downcase | replace: ' ', '-' | remove: '&' | replace: '--', '-' }}">
           {{ post.categories[0] }}
         </span>
-                <span style="margin-left: 1rem; color: #718096;">{{ post.date | date: "%B %d, %Y" }}</span>
+        <span style="margin-left: 1rem; color: #718096;">{{ post.date | date: "%B %d, %Y" }}</span>
         <span class="gc-card-views" data-path="{{ post.url | relative_url }}"
               style="margin-left: 1rem; color: #718096;">👁 …</span>
       </div>
@@ -389,11 +389,11 @@ nav a:hover { background: #2c5530; color: white; }
     <a href="/archives" style="background: #2c5530; color: white; padding: 1rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 600;">View All Articles</a>
   </div>
 </div>
+
 <p style="text-align:center; color:#718096; margin-top:1.5rem;">
   👁 <strong id="gc-total">…</strong> total page views ·
   👥 <strong id="gc-unique">…</strong> visitors
 </p>
-<script>
 function openTab(evt, tabName) {
   var i, tabcontent, tablinks;
   tabcontent = document.getElementsByClassName("tab-content");
