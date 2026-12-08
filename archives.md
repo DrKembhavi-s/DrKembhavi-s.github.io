@@ -38,14 +38,9 @@ permalink: /archives/
         {% for post in yearMonth.items %}
           <div class="archive-post-item">
             <span class="post-date">{{ post.date | date: "%b %d" }}</span>
-            <!-- ✅ FIX 1: removed | capitalize — it was lowercasing multi-word
-                 categories like "Healthcare Policy" → "Healthcare policy".
-                 Categories are already correctly cased in front matter. -->
             <span class="post-category">[{{ post.categories | first }}]</span>
             <a href="{{ post.url | relative_url }}" class="post-title">{{ post.title }}</a>
-                      <a href="{{ post.url | relative_url }}" class="post-title">{{ post.title }}</a>
             <span class="gc-archive-views" data-path="{{ post.url | relative_url }}">👁 …</span>
-          </div>
           </div>
         {% endfor %}
       </div>
@@ -132,9 +127,6 @@ permalink: /archives/
 }
 
 .post-category {
-  /* ✅ FIX 2: increased from 110px to 160px so that longer category
-     names like "Healthcare Policy" and "Reflections & Musings"
-     display on one line without clipping or wrapping. */
   min-width: 160px;
   color: #495057;
   font-size: 0.8em;
@@ -159,11 +151,6 @@ permalink: /archives/
   text-decoration: underline;
 }
 
-  .post-title:hover {
-  color: #0056b3;
-  text-decoration: underline;
-}
-
 .gc-archive-views {
   margin-left: 1rem;
   color: #6c757d;
@@ -171,9 +158,6 @@ permalink: /archives/
   white-space: nowrap;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-  
 /* Responsive */
 @media (max-width: 768px) {
   .archive-container {
@@ -209,6 +193,11 @@ permalink: /archives/
     float: none;
     margin-left: 0.5rem;
   }
+
+  .gc-archive-views {
+    margin-left: 0;
+    margin-top: 0.4rem;
+  }
 }
 </style>
 
@@ -236,7 +225,8 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 
-  window.addEventListener('load', function () {
+// GoatCounter: show view counts next to each article
+window.addEventListener('load', function () {
   setTimeout(function () {
     document.querySelectorAll('.gc-archive-views').forEach(function (el) {
       fetch('https://drkembhavi.goatcounter.com/counter/' +
