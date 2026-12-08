@@ -43,6 +43,9 @@ permalink: /archives/
                  Categories are already correctly cased in front matter. -->
             <span class="post-category">[{{ post.categories | first }}]</span>
             <a href="{{ post.url | relative_url }}" class="post-title">{{ post.title }}</a>
+                      <a href="{{ post.url | relative_url }}" class="post-title">{{ post.title }}</a>
+            <span class="gc-archive-views" data-path="{{ post.url | relative_url }}">👁 …</span>
+          </div>
           </div>
         {% endfor %}
       </div>
@@ -156,6 +159,21 @@ permalink: /archives/
   text-decoration: underline;
 }
 
+  .post-title:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+.gc-archive-views {
+  margin-left: 1rem;
+  color: #6c757d;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  
 /* Responsive */
 @media (max-width: 768px) {
   .archive-container {
@@ -216,5 +234,17 @@ document.addEventListener('DOMContentLoaded', function () {
       month.previousElementSibling.querySelector('.archive-toggle').innerHTML = '▶';
     }
   });
+});
+
+  window.addEventListener('load', function () {
+  setTimeout(function () {
+    document.querySelectorAll('.gc-archive-views').forEach(function (el) {
+      fetch('https://drkembhavi.goatcounter.com/counter/' +
+            encodeURIComponent(el.dataset.path) + '.json')
+        .then(function (r) { return r.ok ? r.json() : { count: '0' }; })
+        .then(function (d) { el.textContent = '👁 ' + d.count; })
+        .catch(function () { el.textContent = '👁 0'; });
+    });
+  }, 1500);
 });
 </script>
