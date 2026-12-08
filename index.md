@@ -394,6 +394,9 @@ nav a:hover { background: #2c5530; color: white; }
   👁 <strong id="gc-total">…</strong> total page views ·
   👥 <strong id="gc-unique">…</strong> visitors
 </p>
+
+<script>
+function openTab(evt, tabName) {
 function openTab(evt, tabName) {
   var i, tabcontent, tablinks;
   tabcontent = document.getElementsByClassName("tab-content");
