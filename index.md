@@ -389,7 +389,10 @@ nav a:hover { background: #2c5530; color: white; }
     <a href="/archives" style="background: #2c5530; color: white; padding: 1rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 600;">View All Articles</a>
   </div>
 </div>
-
+<p style="text-align:center; color:#718096; margin-top:1.5rem;">
+  👁 <strong id="gc-total">…</strong> total page views ·
+  👥 <strong id="gc-unique">…</strong> visitors
+</p>
 <script>
 function openTab(evt, tabName) {
   var i, tabcontent, tablinks;
@@ -414,6 +417,18 @@ window.addEventListener('load', function () {
         .then(function (d) { el.textContent = '👁 ' + d.count; })
         .catch(function () { el.textContent = '👁 0'; });
     });
+  }, 1500);
+});
+
+window.addEventListener('load', function () {
+  setTimeout(function () {
+    fetch('https://drkembhavi.goatcounter.com/counter/TOTAL.json')
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        document.getElementById('gc-total').textContent = d.count;
+        document.getElementById('gc-unique').textContent = d.count_unique;
+      })
+      .catch(function () {});
   }, 1500);
 });
 </script>
