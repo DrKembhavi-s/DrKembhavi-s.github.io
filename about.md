@@ -239,7 +239,7 @@ nav a:hover {
     <!-- Dr. Kembhavi Profile -->
     <div class="author-profile">
       <h2 class="author-name">Dr. Aakash Kembhavi</h2>
-      <p class="author-title">Principal, Jain AGM Ayurvedic Medical College | Director & Consultant Surgeon, Astanga Wellness</p>
+      <p class="author-title">Consultant Surgeon | Former Principal, Professor & HOD, Dept of UG and PG Studies in Shalya Tantra at Jain AGM Ayurvedic Medical College</p>
       
       <div class="section-title">Educational Qualifications</div>
       <div class="qualifications-grid">
@@ -267,8 +267,8 @@ nav a:hover {
       
       <div class="section-title">Current Positions</div>
       <ul class="roles-list">
-        <li><strong>Principal</strong> - Jain AGM Ayurvedic Medical College and Hospital, Varur (Since Feb 2022)</li>
-        <li><strong>Director & Consultant Surgeon</strong> - Astanga Wellness Pvt Ltd, Hubli, Karnataka</li>
+        <li><strong>Consultant Ayurveda Surgeon</strong> - Hubli</li>
+        <li><strong>Former Principal, Professor & HOD, Dept of UG and PG Studies in Shalya Tantra at Jain AGM Ayurvedic Medical College, Varur, Karnataka (Feb 2022 - July 2026)</strong</li>
         <li><strong>Professor & Director of PG Studies</strong> - SGVVT'S SJG Ayurvedic Medical College, Koppal</li>
         <li><strong>Visiting Professor</strong> - Thames Valley University, London</li>
         <li><strong>Board Member</strong> - Europe Ayurveda Academy, France</li>
