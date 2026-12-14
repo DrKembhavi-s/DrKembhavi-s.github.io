@@ -239,13 +239,13 @@ nav a:hover {
     <!-- Dr. Kembhavi Profile -->
     <div class="author-profile">
       <h2 class="author-name">Dr. Aakash Kembhavi</h2>
-      <p class="author-title">Consultant Surgeon | Former Principal, Professor & HOD, Dept of UG and PG Studies in Shalya Tantra at Jain AGM Ayurvedic Medical College</p>
+      <p class="author-title">Consultant Surgeon | Former Principal, Professor & HOD, Dept of UG and PG Studies in Shalya Tantra at Jain AGM Ayurvedic Medical College, Varur, Karnataka</p>
       
       <div class="section-title">Educational Qualifications</div>
       <div class="qualifications-grid">
         <div class="qualification-item">
           <strong>BAMS (1994)</strong><br>
-          <span style="color: #d4af37; font-weight: 600;">🏆 DOUBLE GOLD MEDALIST & UNIVERSITY TOPPER FOR ALL YEARS</span>
+          <span style="color: #d4af37; font-weight: 600;">🏆 DOUBLE GOLD MEDALIST & UNIVERSITY TOPPER in FINAL YEAR BAMS</span>
         </div>
         <div class="qualification-item">
           <strong>MD Shalya Tantra (1998)</strong><br>
