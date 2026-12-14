@@ -239,7 +239,7 @@ nav a:hover {
     <!-- Dr. Kembhavi Profile -->
     <div class="author-profile">
       <h2 class="author-name">Dr. Aakash Kembhavi</h2>
-      <p class="author-title">Consultant Ayurveda Surgeon | Former Principal, Professor & HOD, Dept of UG and PG Studies in Shalya Tantra at Jain AGM Ayurvedic Medical College, Varur, Karnataka</p>
+      <p class="author-title">Consultant Ayurveda Surgeon | Academician, Clinician & Researcher | Former Principal, Professor & HOD, Dept of UG and PG Studies in Shalya Tantra at Jain AGM Ayurvedic Medical College, Varur, Karnataka</p>
       
       <div class="section-title">Educational Qualifications</div>
       <div class="qualifications-grid">
