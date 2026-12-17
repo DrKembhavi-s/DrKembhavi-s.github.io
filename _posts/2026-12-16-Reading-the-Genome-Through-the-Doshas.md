@@ -8,17 +8,17 @@ author: "Dr Aakash Kembhavi"
 
 ![Image 1](/assets/images/posts/DNA to Ancient Wisdom_ A Golden Bridge.png)
 
-Reading the Genome Through the Doshas
+**Reading the Genome Through the Doshas**
 
-*What two decades of Ayurgenomics have shown, what they have not, and what we in Ayurveda must now do ourselves*
+**What two decades of Ayurgenomics have shown, what they have not, and what we in Ayurveda must now do ourselves**
 
 **Dr. Aakash Kembhavi**
 
 MD (Ayu-Shalya), PGDMLS, MS (Counseling & Psychotherapy) | Academician, Clinician & Researcher | Chief Editor, International Journal of Ayurveda
 
-*The Thinking Vaidya - Ayurveda Unfiltered*
+**The Thinking Vaidya - Ayurveda Unfiltered**
 
-**Disclaimer: **The views expressed in this article are my personal opinions as an academician, clinician and researcher. They do not represent the views of any institution, journal or organisation I am or have been associated with. This article is meant for education and academic discussion and is not medical advice. In the interest of transparency, integrity and honesty, I disclose that this article was developed in collaboration with AI tools, which assisted with research, structuring and drafting. The idea, the critical perspective and the final views and conclusions are entirely my own. Nothing here is a criticism of any individual researcher; it is an analysis of methods and of how our community reads them.
+**Disclaimer:** The views expressed in this article are my personal opinions as an academician, clinician and researcher. They do not represent the views of any institution, journal or organisation I am or have been associated with. This article is meant for education and academic discussion and is not medical advice. In the interest of transparency, integrity and honesty, I disclose that this article was developed in collaboration with AI tools, which assisted with research, structuring and drafting. The idea, the critical perspective and the final views and conclusions are entirely my own. Nothing here is a criticism of any individual researcher; it is an analysis of methods and of how our community reads them.
 
 # 1. Why this article
 
