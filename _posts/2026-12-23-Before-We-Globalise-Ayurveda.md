@@ -42,7 +42,7 @@ I say this not as a hypothesis but from direct, primary evidence. Earlier this y
 
 The finding that matters most for this discussion concerns training reach rather than training quality. Just over half of the 161 consenting respondents, 55.3%, reported having received any formal training on the curriculum they are now expected to teach. A further 36.6% reported receiving none, and 8.1% were unsure of their own training status — meaning 44.7% of the faculty base is teaching, right now, a curriculum it has not been confidently prepared to deliver. This is the figure a globalisation roadmap banking on this same workforce ought to reckon with before promising the world a Global Ayurveda Register of ten thousand credentialed practitioners by 2029.
 
-![Image 1](/assets/images/posts/curriculum-help-chart.png)
+![Image 2](/assets/images/posts/training-status-chart.png)
 
 *Training status among 161 consenting faculty respondents, NCISM Curriculum Faculty Experience Survey, 2026.*
 
@@ -52,7 +52,7 @@ Beyond training, faculty rated workload, clarity of NCISM guidance, and implemen
 
 When asked directly, unprompted, what would most help the curriculum achieve its own stated objectives, faculty were unusually clear: sustained faculty development and training led every other option at 47.1%, ahead of reduced documentation and logbook burden (44.1%) and realistic alignment of teaching hours with content volume (41.8%).
 
-![Image 2](/assets/images/posts/training-status-chart.png)
+![Image 1](/assets/images/posts/curriculum-help-chart.png)
 
 *What would most help the curriculum achieve its objectives? Selected all that apply, n = 157.*
 
