@@ -16,9 +16,13 @@ author: "Dr Aakash Kembhavi"
 *Disclaimer: The views expressed here are my personal opinions. They do not represent any institution with which I am or have been affiliated, and they are not medical advice. This article was developed in collaboration with AI tools, which I used for research, structuring and drafting; the idea, the survey, and the final views and conclusions are my own.*
 
  
-
-In brief: NITI Aayog's roadmap for globalising Ayurveda is more substantive than most government output on the subject — real timelines, targets, and an unusually honest admission of the funding gap with China's TCM establishment.  
-But it assumes the domestic foundation is sound. It says nothing about curriculum implementation, faculty readiness, or PG/PhD research competency — and my own nationwide faculty survey (170 respondents, 11 states) suggests that assumption doesn't hold: 45% of faculty are untrained or unsure on the very curriculum this roadmap wants the world to trust.
+## In Brief
+ 
+> NITI Aayog's roadmap for globalising Ayurveda is more substantive than most government output on the subject — real timelines, targets, and an unusually honest admission of the funding gap with China's TCM establishment.
+> 
+> But it assumes the domestic foundation is sound. It says nothing about curriculum implementation, faculty readiness, or PG/PhD research competency — and my own nationwide faculty survey (170 respondents, 11 states) suggests that assumption doesn't hold: 45% of faculty are untrained or unsure on the very curriculum this roadmap wants the world to trust.
+ 
+---
 
 NITI Aayog's Strategic Roadmap for Making Ayurveda Global, prepared with PwC and released this year, is being circulated in Ayurveda circles as a document of vision — proof that the system finally has a serious, government-backed plan to take its place on the world stage. Having gone through it in full, I want to say plainly and without qualification: it is a genuinely better document than most government output on Ayurveda. It attaches real numbers to its ambitions — a Global Ayurveda Register of ten thousand practitioners by 2029 scaling to fifty thousand by 2047, ten International Ayurveda Centres of Excellence by 2035, insurance coverage in at least ten countries by 2047 — phased across 2029, 2035, and 2047 horizons, and names the specific ministries and bodies accountable for each line item. It even admits, with a candour I did not expect from a government paper, that the Ministry of Ayush's entire annual outlay is a small fraction of what China's premier Traditional Chinese Medicine research institution alone commands. That is not a small thing to put in writing, and it deserves to be said clearly and first, before anything else I have to say about it.
 
